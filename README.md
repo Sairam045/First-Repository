@@ -1,0 +1,1 @@
+Power BI is a 'business intelligence and data visualization tool' developed by Microsoft. It allows users to connect to various data sources, transform raw data into meaningful insights, and create interactive reports and dashboards for decision-making. 
